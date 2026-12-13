@@ -3,7 +3,7 @@
 ![Build status](https://github.com/Externius/RandomEncounterGenerator/actions/workflows/main.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-This is an ASP.NET Core 10.0 + Angular project for generating random encounters using D&amp;D5th Edition SRD monsters.
+This is an ASP.NET Core 11.0 + Angular project for generating random encounters using D&amp;D5th Edition SRD monsters.
 
 ## Prerequisites
 
